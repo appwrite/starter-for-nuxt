@@ -23,7 +23,7 @@
     "minimatch@^10.0.0": "^11.0.10",
     "@vercel/nft": {
       "@mapbox/node-pre-gyp": {
-        "tar": "^8.1.9"
+        "tar": "^8.2.2"
       }
     }
   }
